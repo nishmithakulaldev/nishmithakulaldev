@@ -33,4 +33,4 @@ Distributed Systems Patterns · Progressive Delivery · Platform Engineering
 
 ---
 
-![GitHub Snake](https://raw.githubusercontent.com/nishmithakulaldev/nishmithakulaldev/output/github-contribution-grid-snake-dark.svg)
+[![GitHub Streak](https://streak-stats.demolab.com?user=nishmithakulaldev&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
